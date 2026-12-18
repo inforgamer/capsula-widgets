@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "Id": "RelogioMesa",
+    "Name": "Relógio de mesa",
+    "Description": "A hora e a data na área de trabalho, atrás das janelas. Arraste para mudar de lugar.",
+    "Photo": null,
+    "Version": "1.0.0",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-1.0.0/RelogioMesa-1.0.0.zip",
+    "Sha256": "058370B20EDCD5DB48639D174460548ABA70F67C2E1FBFC707D4272AA4091AE9",
+    "Sdk": 2,
+    "Signature": "LI0twKGNTRZlQKmgqyB/8g1XlMrbkhL7Ora6UcUzFqF3LNE0zbueo+ULlKMvhaE+V7UNmSVjLB+xYGa3G8ywXA=="
+  }
+]
