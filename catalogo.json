@@ -1,5 +1,16 @@
 [
   {
+    "Id": "Capsula",
+    "Name": "Cápsula",
+    "Description": "A pílula no topo da tela: música, hora, volume e avisos.",
+    "Photo": null,
+    "Version": "0.2.20",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.20/Capsula-0.2.20.zip",
+    "Sha256": "BE398A15AF8D19E9B08E0DC0B892A82C24A33487512A03B30A257C854BFC9910",
+    "Sdk": 0,
+    "Signature": "APYJTD1hwkRQCDbhaeZlWcRVRsf6aoD88d1hxzK1zI0uMsddr7qRLFY8ua9X7qqenSjd+ICCpYCqFpgdZRKUQQ=="
+  },
+  {
     "Id": "RelogioMesa",
     "Name": "Relógio de mesa",
     "Description": "A hora e a data na área de trabalho, atrás das janelas. Arraste para mudar de lugar; tamanho, segundos e travar em Configurações > Widgets.",
