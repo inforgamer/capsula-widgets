@@ -15,10 +15,10 @@
     "Name": "Relógio de mesa",
     "Description": "A hora na área de trabalho, do seu jeito: mais de 20 modelos, fontes e cores.",
     "Photo": null,
-    "Version": "2.4.0",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-2.4.0/RelogioMesa-2.4.0.zip",
-    "Sha256": "302222D9BBEED7C5A83E808E800FA1975AD195CC858C79262A28AADC49410B8F",
+    "Version": "2.5.0",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-2.5.0/RelogioMesa-2.5.0.zip",
+    "Sha256": "DFDBAC283A01883347F99FE5CFA88AB54D8DE0C8D69E271B09C8F4093A358E60",
     "Sdk": 4,
-    "Signature": "INVadlyFUtDgYKJGWVBnGFL/uoPDc6AMQoXuwRvsXYnJYM/4kC+RyE1VU0NjdpnsWT06jGLQNuS6Eci0Mxb6pA=="
+    "Signature": "dxiDJnwVZ8mCsZHtTB02uoDqQ/P2x9K9RCmcvLBv5UppZ/FcqzjAhcej7hFpKw3vbtI4IuB8WBpp0eQTqiV1Gw=="
   }
 ]
