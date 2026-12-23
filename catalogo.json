@@ -4,21 +4,22 @@
     "Name": "Cápsula",
     "Description": "A pílula no topo da tela: música, hora, volume e avisos.",
     "Photo": null,
-    "Version": "0.2.27",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.27/Capsula-0.2.27.zip",
-    "Sha256": "A6A9BAEF052095DB4EFEDB3AD3CDA9B22147561863B626DA6011FD054618389D",
+    "Version": "0.2.31",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.31/Capsula-0.2.31.zip",
+    "Sha256": "A7CCAA7D0D4750A09416F447A73841A247F47BA252528BB6DB486D743E7BA2E4",
     "Sdk": 0,
-    "Signature": "Gk1GuUBjwN3VGO9eLycoBdqcmHBAMmkNxvnM3RZRaKhbp3w4h+gy4SLCDF1jQjLinP0nDJp8YSHHyW9KCJIfbA=="
+    "Signature": "WIuddIlNtYCehnA0aoGLVMPxgH+NrliH+7vx6tJB7Tt2aLU519KUMQERmK4prY1MU9ID66FIo/JulbW8hoVceA=="
   },
   {
     "Id": "RelogioMesa",
     "Name": "Relógio de mesa",
-    "Description": "A hora e a data na área de trabalho, atrás das janelas. Arraste para mudar de lugar; tamanho, segundos e travar em Configurações > Widgets.",
-    "Photo": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-1.1.3/relogio-mesa.png",
-    "Version": "1.1.3",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-1.1.3/RelogioMesa-1.1.3.zip",
-    "Sha256": "0CF7D5ABC4A0F49C4B19D0205679D67091C2F587AA11667FF70BCAEA6CC49218",
-    "Sdk": 2,
-    "Signature": "pEaoRGMx4ruDzYLPkkrvC/31kcGaJEbrRzY6nQ8N23S93JGJD+WCApHMZH1+63uitmgp8niuB92IwaEQeO54Dw=="
+    "Description": "A hora na área de trabalho, do seu jeito: mais de 20 modelos, fontes e cores.",
+    "Photo": null,
+    "Version": "",
+    "Url": "",
+    "Sha256": "",
+    "Sdk": 4,
+    "Signature": "",
+    "Soon": true
   }
 ]
