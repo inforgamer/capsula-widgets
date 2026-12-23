@@ -4,21 +4,21 @@
     "Name": "Cápsula",
     "Description": "A pílula no topo da tela: música, hora, volume e avisos.",
     "Photo": null,
-    "Version": "0.2.34",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.34/Capsula-0.2.34.zip",
-    "Sha256": "BEB0C8BA8073307BEF68867A9A65EDC89358D92FACC7801B247C30949C472592",
+    "Version": "0.2.35",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.35/Capsula-0.2.35.zip",
+    "Sha256": "9F8C87D345DFDE06F9164EC233EABBBF8D3FD39EC9C952B80C3374B3A677D407",
     "Sdk": 0,
-    "Signature": "Jsu6SwrdHzjYZkosCEOcd0p9ZlXVRdRIOPk29JOEYyuCDEoy2LIcj7C8CKbouQQBXA1d/zX/nFoUGURVwHncPQ=="
+    "Signature": "ie2lopLu25H6L/K3jI7vkDvlfkDnfKUIWu9GAsSUcGwnl6umZWc0944RSowsRC0gP+BOzc5kOWKN/6mf0iXadg=="
   },
   {
     "Id": "RelogioMesa",
     "Name": "Relógio de mesa",
     "Description": "A hora na área de trabalho, do seu jeito: mais de 20 modelos, fontes e cores.",
     "Photo": null,
-    "Version": "2.5.0",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-2.5.0/RelogioMesa-2.5.0.zip",
-    "Sha256": "DFDBAC283A01883347F99FE5CFA88AB54D8DE0C8D69E271B09C8F4093A358E60",
-    "Sdk": 4,
-    "Signature": "dxiDJnwVZ8mCsZHtTB02uoDqQ/P2x9K9RCmcvLBv5UppZ/FcqzjAhcej7hFpKw3vbtI4IuB8WBpp0eQTqiV1Gw=="
+    "Version": "2.6.0",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-2.6.0/RelogioMesa-2.6.0.zip",
+    "Sha256": "71126F71D088E49DCA87DF73A870153C756F52CEC2D49448956C1483FE1AA2CB",
+    "Sdk": 5,
+    "Signature": "YK5zW1Wrt0XhXzY1eaLmsp7xBkdZXNQChAsiBzTrO4PO7kIVDqn0o1kx/U6sqZ41PLMqiTV9KiZVLU2Vrlw4tg=="
   }
 ]
