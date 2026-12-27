@@ -20,5 +20,16 @@
     "Sha256": "71126F71D088E49DCA87DF73A870153C756F52CEC2D49448956C1483FE1AA2CB",
     "Sdk": 5,
     "Signature": "YK5zW1Wrt0XhXzY1eaLmsp7xBkdZXNQChAsiBzTrO4PO7kIVDqn0o1kx/U6sqZ41PLMqiTV9KiZVLU2Vrlw4tg=="
+  },
+  {
+    "Id": "MusicaTela",
+    "Name": "Música na tela (em teste)",
+    "Description": "Em teste: pode falhar ou mudar. A música que toca vira parte do papel de parede, com 38 visuais que seguem o som.",
+    "Photo": null,
+    "Version": "0.3.0",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/MusicaTela-0.3.0/MusicaTela-0.3.0.zip",
+    "Sha256": "FB73B97B32EDD1979E3EFD93599860B922774B5BFE6147886D7142E4654D242E",
+    "Sdk": 5,
+    "Signature": "JvtUh7mvKT2x+nZEpfqBVw4AOcWYYyP1EJid0cnGQ9v8tazcxtMe8EUO8Ws5dlmRBouua37cqd3Rpkrhz6SBbw=="
   }
 ]
