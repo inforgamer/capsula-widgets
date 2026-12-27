@@ -4,11 +4,11 @@
     "Name": "Cápsula",
     "Description": "A pílula no topo da tela: música, hora, volume e avisos.",
     "Photo": null,
-    "Version": "0.2.39",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.39/Capsula-0.2.39.zip",
-    "Sha256": "6748B6523574217BB7F8E5DB6C3E6268837E170CFE35DE28900ED520101E2850",
+    "Version": "0.2.40",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.40/Capsula-0.2.40.zip",
+    "Sha256": "36EDB40EBF5527E923F30D32C551B94A69D5233A9B8E61D6050F49F457512382",
     "Sdk": 0,
-    "Signature": "5W0qpP/qkZpCzH2fSUMwxMH3pXGPlhTcndG8VKJOyWFmNK5jJszQzpXMeoATY6/iT3x2cCiePKhbxhR1Rr9KHw=="
+    "Signature": "9gMfOKTyLk70jynjGLz3pBzAOIAImxa0gepDPAdFw2j8qSVRGaMcrZjC9nw86rHXF0wgYmqYLf/A4zu8onZeMA=="
   },
   {
     "Id": "RelogioMesa",
@@ -26,10 +26,10 @@
     "Name": "Música na tela (em teste)",
     "Description": "Em teste: pode falhar ou mudar. A música que toca vira parte do papel de parede, com 38 visuais que seguem o som.",
     "Photo": null,
-    "Version": "0.4.1",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/MusicaTela-0.4.1/MusicaTela-0.4.1.zip",
-    "Sha256": "44ACFCE058DD9567BA9EC843590B3C9FD90199274201842C9179284F38BBE359",
+    "Version": "0.4.2",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/MusicaTela-0.4.2/MusicaTela-0.4.2.zip",
+    "Sha256": "BBF49EC887F89090FF34F2FD39164E8B41C23DC39995BE109DB43784342F8BC6",
     "Sdk": 6,
-    "Signature": "ITwxiCbXvi3E4vF9i96JtfGJkCOiAaesXhwPgYaB6/HsbInvBSi37F/vagxHa4pX7OISx2o/Z+C0LOYXDCwKMg=="
+    "Signature": "ikgtH7mZZA/TZjZHxsLR/iaRfoChuJ3t/t+Cejc8ZOoM+vOaYVGVZZ+1xPKCpaQfsoJICjIKbf22RfazQdGjbg=="
   }
 ]
