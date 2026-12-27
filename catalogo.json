@@ -34,13 +34,13 @@
   },
   {
     "Id": "Sapo",
-    "Name": "Sapo (acesso antecipado)",
+    "Name": "Mascote (acesso antecipado)",
     "Description": "Acesso antecipado: pode falhar ou mudar. Um sapo de lata que anda na sua tela, senta nas janelas e gosta de carinho.",
     "Photo": null,
-    "Version": "0.1.0",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Sapo-0.1.0/Sapo-0.1.0.zip",
-    "Sha256": "5CDE13E5A099A375CBB567B45F298CB494DBBDAFBAF2E3DC880D000E25C736B4",
+    "Version": "0.1.1",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Sapo-0.1.1/Sapo-0.1.1.zip",
+    "Sha256": "74E6CF187C197F76BBD02F741B376CAA9FB5D8002AD7A071A8EB21AFF9B7E140",
     "Sdk": 4,
-    "Signature": "4+Xg907l3P8rzErmR2K6+Z481b5n2bxIT/STdQHCZ+EK+QhaZtNMO1oQz2ePIPvFefGQUNV8pdcedKwIncQ2Rg=="
+    "Signature": "/0uYs/YBLDWeO1UVZs4zIL6JsnNhSJPlrVhqlDfdNPuclBIbBh5QoAE92R0zgjF65IhvS/s+rD3+JYGoervN/g=="
   }
 ]
