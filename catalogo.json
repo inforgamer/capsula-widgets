@@ -15,22 +15,22 @@
     "Name": "Relógio de mesa",
     "Description": "A hora na área de trabalho, do seu jeito: mais de 20 modelos, fontes e cores.",
     "Photo": null,
-    "Version": "2.8.0",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-2.8.0/RelogioMesa-2.8.0.zip",
-    "Sha256": "788DFE7A08DF8711E058A276F6C29B69419B8DFDC064182D3732AA74DD5503E8",
+    "Version": "2.8.1",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-2.8.1/RelogioMesa-2.8.1.zip",
+    "Sha256": "3A1BB1020AE92FCC1D2CCCC96DC1F119A8354919A15C7C68EE37FB5C2930CEB8",
     "Sdk": 6,
-    "Signature": "kYdKO+aMk42DUdK+2v9Zo7usjAyQa3PY3X/hy7bgE4jy7PNC5XByqJfEbD/R8Jkl3JipQMoFKe/oPuOpG+xa5A=="
+    "Signature": "mAZO1+GZy0jop/bnmzhjulVvoH1OpUoYSimDqkdSv7pfMNOo5usPjL/yQfwcoj4t7LYrb+L0A9r2AmYXXp9ZgA=="
   },
   {
     "Id": "MusicaTela",
     "Name": "Música na tela (em teste)",
     "Description": "Em teste: pode falhar ou mudar. A música que toca vira parte do papel de parede, com 44 visuais que seguem o som.",
     "Photo": null,
-    "Version": "0.6.0",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/MusicaTela-0.6.0/MusicaTela-0.6.0.zip",
-    "Sha256": "A38F17536B19727B71356522DED1E12DA697A741B64152381BA4326C8A35D74D",
+    "Version": "0.6.1",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/MusicaTela-0.6.1/MusicaTela-0.6.1.zip",
+    "Sha256": "BE57F89CE6438E2F89047D0095F0AEF313B6647A7C5C032BC93E0E0CE15F04B9",
     "Sdk": 6,
-    "Signature": "TjhZcpaH++vWt4qyyoxw/WAnZ7GG7hI8eGZvw9svodhZB9SCcfNsFfXL4oBO7oeb6TH8M5BlJgaeCZ7u21V7OQ=="
+    "Signature": "Xg7gnpnchWcDho3eiC2wbWhKqX0a46nP/2pn0vomgIIuJYcXleyE3kyeumeUjCMLhgY8MNHNbNtXevxRj31hFQ=="
   },
   {
     "Id": "Sapo",
