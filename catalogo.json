@@ -31,5 +31,16 @@
     "Sha256": "BBF49EC887F89090FF34F2FD39164E8B41C23DC39995BE109DB43784342F8BC6",
     "Sdk": 6,
     "Signature": "ikgtH7mZZA/TZjZHxsLR/iaRfoChuJ3t/t+Cejc8ZOoM+vOaYVGVZZ+1xPKCpaQfsoJICjIKbf22RfazQdGjbg=="
+  },
+  {
+    "Id": "Sapo",
+    "Name": "Sapo (acesso antecipado)",
+    "Description": "Acesso antecipado: pode falhar ou mudar. Um sapo de lata que anda na sua tela, senta nas janelas e gosta de carinho.",
+    "Photo": null,
+    "Version": "0.1.0",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Sapo-0.1.0/Sapo-0.1.0.zip",
+    "Sha256": "5CDE13E5A099A375CBB567B45F298CB494DBBDAFBAF2E3DC880D000E25C736B4",
+    "Sdk": 4,
+    "Signature": "4+Xg907l3P8rzErmR2K6+Z481b5n2bxIT/STdQHCZ+EK+QhaZtNMO1oQz2ePIPvFefGQUNV8pdcedKwIncQ2Rg=="
   }
 ]
