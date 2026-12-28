@@ -15,11 +15,11 @@
     "Name": "Relógio de mesa",
     "Description": "A hora na área de trabalho, do seu jeito: mais de 20 modelos, fontes e cores.",
     "Photo": null,
-    "Version": "2.8.1",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-2.8.1/RelogioMesa-2.8.1.zip",
-    "Sha256": "3A1BB1020AE92FCC1D2CCCC96DC1F119A8354919A15C7C68EE37FB5C2930CEB8",
+    "Version": "2.8.2",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/RelogioMesa-2.8.2/RelogioMesa-2.8.2.zip",
+    "Sha256": "D71D7D3B88E36429C62B2CE8A7121CEBE769D82C5643B09377D6EDFB69D4909E",
     "Sdk": 6,
-    "Signature": "mAZO1+GZy0jop/bnmzhjulVvoH1OpUoYSimDqkdSv7pfMNOo5usPjL/yQfwcoj4t7LYrb+L0A9r2AmYXXp9ZgA=="
+    "Signature": "WiRHBvEjP+OgNqvtV3xLKEggl835f/P9J5x/PJUYR5k1zVsrvoF7Ce2IpcoYiE7eKIaQj+Iv6j0C8Y532k5dBw=="
   },
   {
     "Id": "MusicaTela",
