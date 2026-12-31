@@ -4,11 +4,11 @@
     "Name": "Cápsula",
     "Description": "A pílula no topo da tela: música, hora, volume e avisos.",
     "Photo": null,
-    "Version": "0.2.40",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.40/Capsula-0.2.40.zip",
-    "Sha256": "36EDB40EBF5527E923F30D32C551B94A69D5233A9B8E61D6050F49F457512382",
+    "Version": "0.2.41",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.41/Capsula-0.2.41.zip",
+    "Sha256": "D72C4C40EC87031FBBBC0957805121ED4C30E864768E91981E843110C7D36E28",
     "Sdk": 0,
-    "Signature": "9gMfOKTyLk70jynjGLz3pBzAOIAImxa0gepDPAdFw2j8qSVRGaMcrZjC9nw86rHXF0wgYmqYLf/A4zu8onZeMA=="
+    "Signature": "WNRlk4hF7dtEIRbOS/FRznxEEonpQK6Yi62j1wSxX/+ZZdJxtoxaqbLfnR+wLv7PCwXgTagRYzp1lzGTHFTNAQ=="
   },
   {
     "Id": "RelogioMesa",
@@ -26,22 +26,22 @@
     "Name": "Música na tela (em teste)",
     "Description": "Em teste: pode falhar ou mudar. A música que toca vira parte do papel de parede, com 44 visuais que seguem o som.",
     "Photo": null,
-    "Version": "0.6.1",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/MusicaTela-0.6.1/MusicaTela-0.6.1.zip",
-    "Sha256": "BE57F89CE6438E2F89047D0095F0AEF313B6647A7C5C032BC93E0E0CE15F04B9",
+    "Version": "0.6.3",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/MusicaTela-0.6.3/MusicaTela-0.6.3.zip",
+    "Sha256": "8DAD1F2713691FEFB98DCE2E35CF296890CC3EAE8821FA05914516EAB169D42B",
     "Sdk": 6,
-    "Signature": "Xg7gnpnchWcDho3eiC2wbWhKqX0a46nP/2pn0vomgIIuJYcXleyE3kyeumeUjCMLhgY8MNHNbNtXevxRj31hFQ=="
+    "Signature": "uHb3kwL1bUIYVQ4nOgZYPDQTxBokQmJ+DIRE7HNBkqfml4yuxGq0ANkFlXDFVAAfUCIIkMOdiXIgmbZaCP1NfQ=="
   },
   {
     "Id": "Sapo",
     "Name": "Mascote (acesso antecipado)",
     "Description": "Acesso antecipado: pode falhar ou mudar. Um sapo de lata que anda na sua tela, senta nas janelas e dança com a música.",
     "Photo": null,
-    "Version": "0.2.0",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Sapo-0.2.0/Sapo-0.2.0.zip",
-    "Sha256": "D4AF79F7B43E99B2D7B8C5A671A2C81530ADD26BF88E029B2ACB4300E2F3EA33",
+    "Version": "0.2.1",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Sapo-0.2.1/Sapo-0.2.1.zip",
+    "Sha256": "1B1D22E454C9E018F00A1E3E1FC9E6319EB87B075A92E37C96C2DBCBDFD5DEBA",
     "Sdk": 4,
-    "Signature": "58wlaz7a6MSUDfPkkFikze1Vx0HkY39EqkceDQCMfScWtZM5/LSygHBoeGryXCicIIJaAeauL0wrRk8Lhlepgg=="
+    "Signature": "ypEVFF2iMkauP8DDYEWAfDzyZbHMuu2SU9TkIGZIrkqJvBYnkcS9GmLOwiA+k+ulXKRcsYrnVQnzrRHnJUWM3Q=="
   },
   {
     "Id": "Busca",
