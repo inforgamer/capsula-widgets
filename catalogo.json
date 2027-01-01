@@ -48,10 +48,10 @@
     "Name": "Busca",
     "Description": "Win+S abre uma busca no lugar da do Windows: apps, arquivos, ajustes e contas, sobre o seu papel de parede.",
     "Photo": null,
-    "Version": "0.5.1",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Busca-0.5.1/Busca-0.5.1.zip",
-    "Sha256": "1FBCCACF7A659351DDA6239D3E2EF469C6C833B9C86DA9D447B5594657257106",
+    "Version": "0.6.0",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Busca-0.6.0/Busca-0.6.0.zip",
+    "Sha256": "BDD44F05BCEE27AC2C36C0D8F062E2D40FAE0EA9313EDE058146AB6C8A87A07D",
     "Sdk": 4,
-    "Signature": "xDKg/MGfzwjbFmzbgoR1QmvLk4cRb4CjmZ1DPcoWwUwsB9T+fDactqe+wyGClGPJeLJH1kX0oTM2/8Xguv3YvA=="
+    "Signature": "D35DpLGGdl5av7SITlv/Hvq50Mr3hRAqFpEPz/P3BbSDu0ibUN8DM7TCoNs/ScIc/v6uT+RR+4y1ZESpj7dgCw=="
   }
 ]
