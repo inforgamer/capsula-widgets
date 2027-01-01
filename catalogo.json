@@ -4,11 +4,11 @@
     "Name": "Cápsula",
     "Description": "A pílula no topo da tela: música, hora, volume e avisos.",
     "Photo": null,
-    "Version": "0.2.41",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.41/Capsula-0.2.41.zip",
-    "Sha256": "D72C4C40EC87031FBBBC0957805121ED4C30E864768E91981E843110C7D36E28",
+    "Version": "0.2.42",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Capsula-0.2.42/Capsula-0.2.42.zip",
+    "Sha256": "F9471ECF67FEB01BE9490D63DDF68B22C241540083B96D8E324DFFCDDC5C4938",
     "Sdk": 0,
-    "Signature": "WNRlk4hF7dtEIRbOS/FRznxEEonpQK6Yi62j1wSxX/+ZZdJxtoxaqbLfnR+wLv7PCwXgTagRYzp1lzGTHFTNAQ=="
+    "Signature": "jqC+gbx7LUocjsS+SCYP2W+ziW0QTO4pln62tgAMWaE6f2o4UuakNzFYvxebeVSneyxBv2uxeDror0kVCDg5Hw=="
   },
   {
     "Id": "RelogioMesa",
