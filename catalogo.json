@@ -23,14 +23,14 @@
   },
   {
     "Id": "MusicaTela",
-    "Name": "Música na tela (em teste)",
-    "Description": "Em teste: pode falhar ou mudar. A música que toca vira parte do papel de parede, com 44 visuais que seguem o som.",
+    "Name": "Música na tela",
+    "Description": "A música que toca vira parte do papel de parede, com 44 visuais que seguem o som.",
     "Photo": null,
-    "Version": "0.6.3",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/MusicaTela-0.6.3/MusicaTela-0.6.3.zip",
-    "Sha256": "8DAD1F2713691FEFB98DCE2E35CF296890CC3EAE8821FA05914516EAB169D42B",
+    "Version": "0.6.4",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/MusicaTela-0.6.4/MusicaTela-0.6.4.zip",
+    "Sha256": "FCBBD4EC550BACC77761D852C362E5C7F62A4DAF9F8C41E04C6CA7B751E5247B",
     "Sdk": 6,
-    "Signature": "uHb3kwL1bUIYVQ4nOgZYPDQTxBokQmJ+DIRE7HNBkqfml4yuxGq0ANkFlXDFVAAfUCIIkMOdiXIgmbZaCP1NfQ=="
+    "Signature": "A+PBdrZh97pHAjON1BgpKjxNKwGj0vVIJ3xJIj61L+kAsrHrOfAD3ELlc0rtTsUSiHu92a5SYIeKiQLvA56bXA=="
   },
   {
     "Id": "Sapo",
@@ -53,5 +53,16 @@
     "Sha256": "BDD44F05BCEE27AC2C36C0D8F062E2D40FAE0EA9313EDE058146AB6C8A87A07D",
     "Sdk": 4,
     "Signature": "D35DpLGGdl5av7SITlv/Hvq50Mr3hRAqFpEPz/P3BbSDu0ibUN8DM7TCoNs/ScIc/v6uT+RR+4y1ZESpj7dgCw=="
+  },
+  {
+    "Id": "Dock",
+    "Name": "Dock (acesso antecipado)",
+    "Description": "Acesso antecipado: pode falhar ou mudar. Uma barra de apps que combina com o papel de parede, junto com a do Windows ou no lugar dela, com seis visuais.",
+    "Photo": null,
+    "Version": "0.3.1",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Dock-0.3.1/Dock-0.3.1.zip",
+    "Sha256": "B593D346D363FF94B60A52B1480F55212EA302C1D0B29043B35B29652FB9FC38",
+    "Sdk": 7,
+    "Signature": "MRuYGZzh4w+IiPMUfHeiiFCqodsm27J1XNeIH1rOpzuJHfIEPMDY71R0Pos3njf+EiNsIsmIzgJ7Cj9+cSNmOQ=="
   }
 ]
