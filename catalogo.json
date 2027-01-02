@@ -37,11 +37,11 @@
     "Name": "Mascote (acesso antecipado)",
     "Description": "Acesso antecipado: pode falhar ou mudar. Um sapo de lata que anda na sua tela, senta nas janelas e dança com a música.",
     "Photo": null,
-    "Version": "0.2.1",
-    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Sapo-0.2.1/Sapo-0.2.1.zip",
-    "Sha256": "1B1D22E454C9E018F00A1E3E1FC9E6319EB87B075A92E37C96C2DBCBDFD5DEBA",
+    "Version": "0.3.0",
+    "Url": "https://github.com/inforgamer/capsula-widgets/releases/download/Sapo-0.3.0/Sapo-0.3.0.zip",
+    "Sha256": "20AD1BB512FDBC772BBF68ED5E5AE26EFB4536427457685C6782E3995E4103CB",
     "Sdk": 4,
-    "Signature": "ypEVFF2iMkauP8DDYEWAfDzyZbHMuu2SU9TkIGZIrkqJvBYnkcS9GmLOwiA+k+ulXKRcsYrnVQnzrRHnJUWM3Q=="
+    "Signature": "ldwNRjwWaBWCnOBZbFoCcwgUHhQvzSM+dZkuAkcw1F/vEtc+lE1TUGYqx5N+4qjDJIwoCeQlMD8Wj45Pv2My7w=="
   },
   {
     "Id": "Busca",
